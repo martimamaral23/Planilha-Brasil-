@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Indicadores Econômicos do Brasil por Governo</title>
+  <style>
+    body {
+      font-family: Arial;
+      margin: 40px;
+      background: #f5f5f5;
+      color: #333;
+    }
+    h1 {
+      color: #0a3d62;
+    }
+    .box {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    a {
+      color: #1e3799;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>📊 Indicadores do Brasil por Governo</h1>
+
+  <div class="box">
+    <h2>📥 Planilha</h2>
+    <p>
+      <a href="COLOQUE_AQUI_O_LINK_DA_PLANILHA" target="_blank">
+        Baixar planilha completa
+      </a>
+    </p>
+  </div>
+
+  <div class="box">
+    <h2>📚 Fontes oficiais</h2>
+    <ul>
+      <li><a href="https://www.ibge.gov.br/indicadores.html" target="_blank">IBGE</a></li>
+      <li><a href="https://www.ipeadata.gov.br/princ_i.aspx" target="_blank">IpeaData</a></li>
+      <li><a href="https://data.worldbank.org" target="_blank">Banco Mundial</a></li>
+      <li><a href="https://hdr.undp.org" target="_blank">PNUD (IDH)</a></li>
+      <li><a href="https://www.bcb.gov.br" target="_blank">Banco Central</a></li>
+    </ul>
+  </div>
+
+  <div class="box">
+    <h2>ℹ️ Observação</h2>
+    <p>
+      Os dados são originalmente disponibilizados por ano e foram agrupados por governo para análise comparativa.
+    </p>
+  </div>
+
+</body>
+</html>
